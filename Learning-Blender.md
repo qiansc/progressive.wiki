@@ -42,5 +42,6 @@
 * ctr+sft+alt+C  设置轴心点到几何中心
 
 **5.27**
+
 *ctrl+shift+LMB  节点编辑器自动连接
 *ctrl+T     节点编辑器增加映射
