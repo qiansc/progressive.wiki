@@ -104,9 +104,8 @@
 * ctr+r  设置旋转方式
 * ctr+alt+a  姿态，对齐骨骼
 
+**6.09** PBR：Physically Based Rendering 基于物理渲染技术原理
 ## Todo
-
-
 
 * **大师课**
   * 8h（概述建模、细节、uv、烘焙、图案、渲染、图层）
