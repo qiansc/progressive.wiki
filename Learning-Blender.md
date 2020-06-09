@@ -105,7 +105,13 @@
 * ctr+alt+a  姿态，对齐骨骼
 
 **6.09** PBR：Physically Based Rendering 基于物理渲染技术原理
+
 ## Todo
+
+**6.10 11 12** Modeling 建模 | BMesh 多边形建模基础
+**6.13** UV Editor + TexTools 插件 |（布兰德）UV Mapping
+**6.14** MD
+
 
 * **大师课**
   * 8h（概述建模、细节、uv、烘焙、图案、渲染、图层）
