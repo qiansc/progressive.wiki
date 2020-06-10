@@ -106,6 +106,10 @@
 
 **6.09** PBR：Physically Based Rendering 基于物理渲染技术原理
 
+**6.10 11 12** Modeling 建模 | BMesh 多边形建模基础
+* ctrl+l 体元素选择
+
+
 ## Todo
 
 **6.10 11 12** Modeling 建模 | BMesh 多边形建模基础
