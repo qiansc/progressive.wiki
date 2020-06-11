@@ -106,13 +106,15 @@
 
 **6.09** PBR：Physically Based Rendering 基于物理渲染技术原理
 
-**6.10 11 12** Modeling 建模 | BMesh 多边形建模基础
+**6.10** Modeling 建模 | BMesh 多边形建模基础
 * ctrl+l 体元素选择
 * .      选中全屏
 * HOME   所有物体全屏
 * ctrl+ +/- 增量选择
 * gg     滑动
 
+**6.11** Modeling 建模 | BMesh 多边形建模基础
+* sft+tab 吸附开关
 
 ## Todo
 
