@@ -118,6 +118,7 @@
 * sft+n   法线方向切换
 * p       分离
 * ctr+j   合并
+* ctrl+m  镜像
 
 ## Todo
 
