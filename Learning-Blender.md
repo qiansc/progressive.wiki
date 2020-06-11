@@ -116,6 +116,8 @@
 **6.11** Modeling 建模 | BMesh 多边形建模基础
 * sft+tab 吸附开关
 * sft+n   法线方向切换
+* p       分离
+* ctr+j   合并
 
 ## Todo
 
