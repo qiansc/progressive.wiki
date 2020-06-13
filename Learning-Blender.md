@@ -122,6 +122,7 @@
 * ctrl+b v 开启定点模式
 * sft+g    选择相似
 * k        切割，space确认，ctr按住吸附中心
+* sft+RM   移动游标
 
 ## Todo
 
