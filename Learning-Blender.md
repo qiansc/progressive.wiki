@@ -117,11 +117,12 @@
 * sft+tab 吸附开关
 * sft+n   法线方向切换
 * p       分离
-* ctr+j   合并
+* ctrl+j   合并
 * ctrl+m  镜像
 
 **6.13** Modeling 建模 | BMesh 多边形建模基础
-* crtl+b v 开启定点模式
+* ctrl+b v 开启定点模式
+* sft+g  选择相似
 
 ## Todo
 
