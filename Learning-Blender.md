@@ -120,11 +120,13 @@
 * ctr+j   合并
 * ctrl+m  镜像
 
+**6.13** Modeling 建模 | BMesh 多边形建模基础
+* crtl+b v 开启定点模式
+
 ## Todo
 
-**6.10 11 12** Modeling 建模 | BMesh 多边形建模基础
-**6.13** UV Editor + TexTools 插件 |（布兰德）UV Mapping
-**6.14** MD
+**6.14** UV Editor + TexTools 插件 |（布兰德）UV Mapping
+**6.15** MD
 
 
 * **大师课**
