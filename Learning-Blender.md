@@ -131,11 +131,13 @@
 
 * ctr+i  编辑下反选面
 
-**6.14** Modeling 建模 | BMesh 多边形建模基础 | BMesh 多边形建模布线深入理解
+**6.14** Modeling 建模 | BMesh 多边形建模基础 
 
 ## Todo
 
-**6.15 16 17 18** Blender BMesh | Polygon （布兰德）多边形建模规律总结
+**6.15** BMesh 多边形建模布线深入理解
+
+**16 17 18** Blender BMesh | Polygon （布兰德）多边形建模规律总结
 
 **6.19** Workbench 工作台渲染引擎
 
