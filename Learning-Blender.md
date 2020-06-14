@@ -127,6 +127,10 @@
 * sft+g    选择相似
 * sft+alt+s编辑模式多选点，拉鼠标球形化
 
+**6.13** Modeling 建模 | BMesh 多边形建模基础
+
+* ctr+i  编辑下反选面
+
 ## Todo
 
 **6.14** UV Editor + TexTools 插件 |（布兰德）UV Mapping
