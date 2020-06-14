@@ -131,10 +131,25 @@
 
 * ctr+i  编辑下反选面
 
+**6.14** Modeling 建模 | BMesh 多边形建模基础 | BMesh 多边形建模布线深入理解
+
 ## Todo
 
-**6.14** UV Editor + TexTools 插件 |（布兰德）UV Mapping
-**6.15** MD
+**6.15 16 17 18 ** Blender BMesh | Polygon （布兰德）多边形建模规律总结
+
+**6.19 ** Workbench 工作台渲染引擎
+
+**6.20 21 22 ** Light | Cycles 物理灯光理论与布光准则 + HDR Light Studio
+
+**6.23 24 25 26 ** Cycles 循环渲染器 | 设置、优化、降噪、分层
+
+**6.27 28 29 30 ** UV Editor + TexTools 插件 |（布兰德）UV Mapping
+
+**7.1 2 3 4 5 ** MD
+
+**7.6 7 8 9 ** PBR 着色节点编辑器+全部着色节点使用手册
+
+
 
 
 * **大师课**
