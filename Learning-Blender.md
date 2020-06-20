@@ -135,7 +135,7 @@
 
 **6.15** BMesh 多边形建模布线深入理解
 
-**16 17 18 19 20 21 ** Blender BMesh | Polygon （布兰德）多边形建模规律总结
+**16 17 18 19 20 21** Blender BMesh | Polygon （布兰德）多边形建模规律总结
 
 ## Todo
 
