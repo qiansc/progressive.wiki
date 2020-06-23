@@ -135,13 +135,13 @@
 
 **6.15** BMesh 多边形建模布线深入理解
 
-**16 17 18 19 20 21** Blender BMesh | Polygon （布兰德）多边形建模规律总结
+**16 17 18 19 20 21 22 23** Blender BMesh | Polygon （布兰德）多边形建模规律总结
 
 ## Todo
 
-**6.22** Workbench 工作台渲染引擎
+**6.23** Workbench 工作台渲染引擎
 
-**6.23~25** Light | Cycles 物理灯光理论与布光准则 + HDR Light Studio
+**6.24~25** Light | Cycles 物理灯光理论与布光准则 + HDR Light Studio
 
 **6.26~30~** Cycles 循环渲染器 | 设置、优化、降噪、分层
 
