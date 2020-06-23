@@ -135,21 +135,21 @@
 
 **6.15** BMesh 多边形建模布线深入理解
 
-**16 17 18 19 20 21 22 23** Blender BMesh | Polygon （布兰德）多边形建模规律总结
-
-## Todo
+**6.16 17 18 19 20 21 22 23** Blender BMesh | Polygon （布兰德）多边形建模规律总结
 
 **6.23** Workbench 工作台渲染引擎
 
-**6.24~25** Light | Cycles 物理灯光理论与布光准则 + HDR Light Studio
+## Todo
 
-**6.26~30~** Cycles 循环渲染器 | 设置、优化、降噪、分层
+**6.24** Light | Cycles 物理灯光理论与布光准则 + HDR Light Studio
 
-**7.1~7.5** UV Editor + TexTools 插件 |（布兰德）UV Mapping
+**6.25** Cycles 循环渲染器 | 设置、优化、降噪、分层
 
-**7.6~7.10** MD
+**6.26~30** UV Editor + TexTools 插件 |（布兰德）UV Mapping
 
-**7.10~7.15** PBR 着色节点编辑器+全部着色节点使用手册
+**7.1~7.5** MD
+
+**7.5~7.10** PBR 着色节点编辑器+全部着色节点使用手册
 
 
 
