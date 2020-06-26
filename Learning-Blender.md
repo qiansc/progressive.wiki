@@ -139,13 +139,14 @@
 
 **6.23** Workbench 工作台渲染引擎
 
-## Todo
-
 **6.24** Light | Cycles 物理灯光理论与布光准则 + HDR Light Studio
 
 **6.25** Cycles 循环渲染器 | 设置、优化、降噪、分层
 
-**6.26~30** UV Editor + TexTools 插件 |（布兰德）UV Mapping
+**6.26~27** UV Editor + TexTools 插件 |（布兰德）UV Mapping
+
+
+## Todo
 
 **7.1~7.5** MD
 
